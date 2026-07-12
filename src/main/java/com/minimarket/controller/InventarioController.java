@@ -84,11 +84,11 @@ public class InventarioController {
                             examples = @ExampleObject(value = """
                                     {
                                       "producto": {
-                                        "id": 1
+                                        "id": 2
                                       },
                                       "tipoMovimiento": "ENTRADA",
                                       "cantidad": 10,
-                                      "descripcion": "Ingreso de stock"
+                                      "fechaMovimiento": "2026-07-12T23:45:00"
                                     }
                                     """)
                     )

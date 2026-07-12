@@ -85,11 +85,7 @@ public class UsuarioController {
                                     {
                                       "username": "cliente1",
                                       "password": "123456",
-                                      "roles": [
-                                        {
-                                          "id": 1
-                                        }
-                                      ]
+                                      "roles": []
                                     }
                                     """)
                     )
